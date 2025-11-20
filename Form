@@ -1,0 +1,79 @@
+<!doctype html>
+<html>
+    <head>
+        <title> Assignment 4</title>
+    </head>
+    <style>
+        body{
+            background-image:url("sportbg1.jpg");
+            background-repeat:no-repeat;
+            background-size:cover;
+            background-position:center;
+        }
+        </style>
+    <body>
+       <center> <img src="logosit.jpg" style="width:500px; height: 70px;"></center>
+<h1 style="background-color: #e3d9d7;"> <CENTER>Sports spectra</CENTER></h1>
+<p><center><i><b>Sports Spectra at Symbiosis Nagpur is a two-day sports fest celebrating teamwork, inclusivity, and competitive spirit through various athletic events.</b></i></center></p><br>
+    <form>
+        <lable>
+           <b> First Name:</b>
+        <input type="text"name="First_Name">
+        </lable>
+                <lable>
+           <b> Middle Name:</b>
+        <input type="text"name="middle_Name">
+        </lable>
+        <lable>
+            <b>Last Name:</b>
+        <input type="text"name="Last_Name">
+        </lable><br><br>
+        <lable>
+           <b> PRN :</b>  
+             <input type="text"name="PRN">
+        </lable>
+         <lable>
+           <b> Semister :</b>
+             <input type="text"name="sem">
+        </lable>
+        <lable>
+                <b> Sit mail Id :</b>
+             <input type="email"name="Sit_mail_id ">
+        </lable><br>
+        <br>
+        Date of Birth : 
+        <input type="date" name="bday"><br><br>
+       
+
+          
+       <b> Section :</b>
+
+        
+        
+        <br>
+        <input type="radio" name="A">A<br>
+                <input type="radio" name="B" value="on">B<br>
+                <input type="radio" name="C" value="on">C<br>
+                <input type="radio" name="D" value="on">D<br><br>
+       <h1> Select any sport in  which you are intrested :</h1>
+ <input type="checkbox" name="Cricket" value="on">Cricket <br>
+ <input type="checkbox" name="football" value="on">football<br>
+ <input type="checkbox" name="Basketball" value="on">Basketball<br>
+ <input type="checkbox" name="vollyball" value="on">vollyball <br>
+ <input type="checkbox" name="swimming" value="on">swimming <br>
+ <input type="checkbox" name="handball" value="on">handball <br>
+ <input type="checkbox" name="other" value="on">other: <br>
+ <textarea rows="2" clos="10"
+ name="other">Enter the name of sports</textarea>
+ <br><br><br>
+<b> If you have any designation or Achievement kindly attached your certificate here :</b> <br><br>
+<input type="file" name="fileupload" accept="img"><br><br>
+<b>Your contact number:</b>
+<input type="tel" name="num">
+<br><br>
+<b>Are you excited for this amazing event ?</b><br><br>
+<input type="range" name="points" min="0" max="5"><br><br>
+<input type="submit" name="submit" value="submit" />
+        
+    </body>
+</html>
