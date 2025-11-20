@@ -1,0 +1,39 @@
+<html>
+<head>
+  <title> 2nd Assignment </title>
+</head>
+<body>
+<table border="1">
+<caption> Student Grades</caption>
+<thead>
+  <tr>
+    <th>Name</th>
+    <th>Maths</th>
+    <th>Physics</th>
+  </tr>
+</thead>
+  <tbody>
+   <tr>
+    <td>A</td>
+    <td>98</td>
+    <td>92</td>
+  </tr>
+  <tr>
+    <td>B</td>
+    <td>94</td>
+    <td>90</td>
+  </tr>
+  <tr>
+    <td>C</td>
+    <td>87</td>
+    <td>98</td>
+  </tr>
+  </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="3"> End of Table</td>
+      </tr> 
+    </tfoot>
+</table>
+</body>
+</html>
