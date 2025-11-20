@@ -1,0 +1,41 @@
+<html>
+<head>
+  <title>
+Assignment 2
+  </title>
+</head>
+      <body background="C:\Users\ATHARVA\OneDrive\Pictures\Haldiram-logo.png">
+          <b style="color:Green">!!! WELCOME!!!</b>
+            <H1 style="text-align:left; color:red"> HALDIRAM's </H1> 
+              <img src="C:\Users\ATHARVA\Downloads\WhatsApp Image 2025-08-19 at 8.40.37 PM.jpeg"
+                style="width:300px;height:100px;">
+              <img src="C:\Users\ATHARVA\Downloads\WhatsApp Image 2025-08-20 at 12.09.59 AM.jpeg" 
+                style="width:300px;height:100px;">
+              <img src="C:\Users\ATHARVA\Downloads\WhatsApp Image 2025-08-20 at 12.09.58 AM.jpeg"
+                style="width:300px;height:100px;">
+              <img src="C:\Users\ATHARVA\Downloads\WhatsApp Image 2025-08-20 at 12.09.59 AM (1).jpeg"
+                style="width:300px;height:100px;">
+       <p style="font-family:times new roman">Haldiram's is a well-known Indian food company,<br> famous for its sweets and snacks, particularly namkeens.</p>
+           <button onclick="document.location='https://www.haldirams.com/'">
+            VISIT US </Button>
+            <h2 style="color:red"><i> About Haldiram </i> </h2>
+       <p>Haldiram's provides a variety of facilities including a wide range of food products<br> (sweets, snacks, beverages),dining options (restaurants and banquet halls), and retail                         outlets.</p> 
+          <img src="C:\Users\ATHARVA\Downloads\WhatsApp Image 2025-08-20 at 12.20.26 AM.jpeg"
+            style="width:300px;height:100px;">
+          <img src="C:\Users\ATHARVA\Downloads\WhatsApp Image 2025-08-20 at 12.20.26 AM (1).jpeg"
+            style="width:300px;height:100px;">
+
+      <p style="color:violet"> <b><u>Visit Us Offline </u></b><br></P>
+        A.Medical square<br>
+        B.Ajni<br>
+        C.Dhantoli<br>
+      <br>
+     <b style="color:darkblue">!!!Thank you visit us again!!!</b>
+
+
+
+
+
+
+</body>
+</html>
